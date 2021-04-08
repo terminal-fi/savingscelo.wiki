@@ -5,8 +5,8 @@ CELO that is locked in the core protocol is unusable for anything else. It can n
 be sold, it can be used as a collateral and so on. Only thing it can do is earn 5-6% APY but otherwise all that 
 capital remains completely unused.
 
-SavingsCELO aims to solve this by providing a tokenized version of the locked and interest bearing CELO. This way,
-users can still earn 5-6% APY, but can also maintain flexibility to sell the locked tokens on an open market, 
+SavingsCELO aims to improve this by providing a tokenized version of the locked and interest bearing CELO. This way
+users can still earn 5-6% APY, but can also maintain flexibility to sell the tokens on an open market, 
 can potentially use it as a collateral or use it in any other DeFI project that gets deployed on the Celo platform. 
 
 For deeper technical details refer to the README and the source code: https://github.com/zviadm/savingscelo#readme
