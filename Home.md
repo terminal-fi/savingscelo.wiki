@@ -32,11 +32,11 @@ by using a command line tool: [savingscelo-cli](https://github.com/zviadm/saving
 # Risks
 
 * Smart Contract risk is the biggest risk associated with the SavingsCELO project. Deposited CELO can be potentially 
-stolen or lost if there are unexpected bugs or exploits in the contract code. 
-* For more details, check out the documentation and source code itself: https://github.com/zviadm/savingscelo#readme
+stolen or lost if there are unexpected bugs or exploits in the contract code. For more details, check out the 
+documentation and source code itself: https://github.com/zviadm/savingscelo#readme
 * More minor risk is that sCELO tokens may not accrue as much rewards if SavingsCELO ends up voting for badly 
 performing validator groups. This risk is fairly minimal since voted group can be easily changed in case of a slashing
-incident, and most groups that don't get slashed have been earning roughly the same amount of voter rewards in the
+incident, and groups that don't get slashed have been earning roughly the same amount of voter rewards in the
 Celo network.
 
 # SavingsCELO x Ubeswap
