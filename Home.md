@@ -34,7 +34,7 @@ by using a command line tool: [savingscelo-cli](https://github.com/zviadm/saving
 sCELO tokens are fully fungible, standardized tokens, thus they can be easily integrated in most DeFi projects that
 get deployed on the Celo network. First such integration will come through [Ubeswap](https://ubeswap.org). 
 
-CELO <-> sCELO trading pair will be deployed on Ubeswap. Using this pool, sCELO tokens can be redeemed for CELO, instantly,
+CELO <-> sCELO trading pair will be deployed on Ubeswap. Using this pool, sCELO tokens can be redeemed for CELO instantly,
 at a market price. Caveat is of course that market price will be variable depending on the demand and the supply. In
 addition to that, Ubeswap will charge additional 0.03% trading fee for the trades. 
 
