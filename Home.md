@@ -17,10 +17,10 @@ SavingsCELO has a very simple design from the user's perspective:
 * User can deposit X amount of CELO to receive back Y amount of sCELO tokens.
 * After some time passes, user can return Y amount of sCELO tokens to redeem >X amount of CELO tokens back.
 
-There is an underlying exchange rate between sCELO and CELO tokens that continues to increase as SavingsCELO
-contract continues to earn voter rewards every epoch. So even if the number of sCELO tokens remains the same in
-the user's wallet, they can be redeemed for more and more CELO as time goes by. This is very similar to how 
-[Compound cTokens](https://compound.finance/docs/ctokens) work.
+While the number of sCELO tokens a user holds doesn't change over time, the value of sCELO vs CELO increases as 
+voter rewards come in. When a user eventually redeems their sCELO for CELO they will receive roughly the same 
+amount of CELO back as if they had staked it on a validator group. sCELO interest accrual mechanism is very similar 
+to how [Compound cTokens](https://compound.finance/docs/ctokens) work.
 
 ***NOTE:*** While deposits are instant, redemptions are delayed by the 
 [unlocking period](https://docs.celo.org/celo-codebase/protocol/proof-of-stake/locked-gold#unlocking-period) 
@@ -28,6 +28,12 @@ the user's wallet, they can be redeemed for more and more CELO as time goes by. 
 
 Users can interact with the SavingsCELO smart contract using an app in [Celo Terminal](https://celoterminal.com), or
 by using a command line tool: [savingscelo-cli](https://github.com/zviadm/savingscelo#usage)
+
+# Risks
+
+* Smart Contract risk is the biggest risk associated with the SavingsCELO project. If there are unexpected bugs or 
+exploits in the contract, deposited CELO can be potentially stolen or lost. 
+* For more details, check out the documentation and source code itself: https://github.com/zviadm/savingscelo#readme
 
 # SavingsCELO x Ubeswap
 
