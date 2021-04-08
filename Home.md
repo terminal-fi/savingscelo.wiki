@@ -44,6 +44,6 @@ protocols, like [Moola](https://moola.market/).
 # Contact & Discussions
 
 To discuss the project or ask questions about it, join the [Celo Discord](https://chat.celo.org/) and ask questions
-in `#general-users` channel. Make sure you tag `@zviad | WOTRust` in your questions.
+in `#general-users` channel. Make sure you tag `@zviad | WOTrust` in your questions.
 
  
