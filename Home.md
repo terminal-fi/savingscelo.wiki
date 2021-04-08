@@ -46,7 +46,7 @@ get deployed on the Celo network. First such integration will come through [Ubes
 
 CELO <-> sCELO trading pair will be deployed on Ubeswap. Using this pool, sCELO tokens can be redeemed for CELO instantly,
 at a market price. Caveat is of course that market price will be variable depending on the demand and the supply. In
-addition to that, Ubeswap will charge additional 0.03% trading fee for the trades. 
+addition to that, Ubeswap will charge additional 0.3% trading fee for the trades. 
 
 Once CELO <-> sCELO liquidity grows, it will become easier to make sCELO tokens a viable collateral asset in lending 
 protocols, like [Moola](https://moola.market/).
