@@ -39,6 +39,17 @@ performing validator groups. This risk is fairly minimal since voted group can b
 incident, and groups that don't get slashed have been earning roughly the same amount of voter rewards in the
 Celo network.
 
+# Limitations
+
+There are 2 main limitations that come with the SavingsCELO compared to using the native Locked CELO protocol directly:
+#1 As a SavingsCELO user you can not control which validators are receiving your votes. Election voting is controlled by the 
+SavingsCELO Group Manager.
+#2 As a SavingsCELO user you can not participate in Governance voting.
+
+While first limitation is fundamental in the design and will not change, second limitation can be removed in future
+with additional mechanisms that will allow SavingsCELO users to still participate in Governance voting safely. See
+[launch phases](https://github.com/zviadm/savingscelo/wiki/Launch-Phases) for more details on the timelines.
+
 # SavingsCELO x Ubeswap
 
 sCELO tokens are fully fungible, standardized tokens, thus they can be easily integrated in most DeFi projects that
