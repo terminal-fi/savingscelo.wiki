@@ -47,8 +47,8 @@ There are 2 main limitations that come with the SavingsCELO compared to using th
 SavingsCELO Group Manager.
 2. As a SavingsCELO user you can not participate in Governance voting.
 
-While first limitation is fundamental in the design and will not change, second limitation can be removed in future
-with additional mechanisms that will allow SavingsCELO users to still participate in Governance voting safely. See
+While first limitation is fundamental in the design and will not change, second limitation can and will be removed in 
+future with additional mechanisms that will allow SavingsCELO users to participate in the Governance voting safely. See
 [launch phases](https://github.com/zviadm/savingscelo/wiki/Launch-Phases) for more details on the timelines.
 
 # SavingsCELO x Ubeswap
