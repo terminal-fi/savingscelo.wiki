@@ -42,9 +42,10 @@ Celo network.
 # Limitations
 
 There are 2 main limitations that come with the SavingsCELO compared to using the native Locked CELO protocol directly:
-#1 As a SavingsCELO user you can not control which validators are receiving your votes. Election voting is controlled by the 
+
+1. As a SavingsCELO user you can not control which validators are receiving your votes. Election voting is controlled by the 
 SavingsCELO Group Manager.
-#2 As a SavingsCELO user you can not participate in Governance voting.
+2. As a SavingsCELO user you can not participate in Governance voting.
 
 While first limitation is fundamental in the design and will not change, second limitation can be removed in future
 with additional mechanisms that will allow SavingsCELO users to still participate in Governance voting safely. See
