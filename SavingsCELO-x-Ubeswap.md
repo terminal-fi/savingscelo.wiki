@@ -1,6 +1,6 @@
 # Usage
 
-sCELO tokens trade on Ubeswap directly like every other token. You can trade sCELO and add sCELO<->CELO liquidity
+sCELO tokens trade on Ubeswap directly like every other token. You can trade sCELO and add sCELO+CELO liquidity
 from the Ubeswap interface. However, it is strongly recommended to use the "SavingsCELO" Celo Terminal app for all
 sCELO interactions, including for trading on Ubeswap. 
 
