@@ -4,7 +4,7 @@
 - Owner: 2 of 3 MultiSig: (WOTrust + TBD + TBD).
 - Group Manager: WOTrust
 
-## Phase 1.5: CELO <-> sCELO Liquidity on Ubeswap (Planned: 04/21/2021)
+## Phase 1.5: CELO+sCELO Liquidity on Ubeswap (Planned: 04/21/2021)
 - Functionality integrated directly in SavingsCELO Terminal app.
 
 ## Phase 2: SavingsCELOVGroup (Planned: Once/if SavingsCELO has enough CELO to elect a new Group)
