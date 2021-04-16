@@ -56,7 +56,7 @@ future by implementing additional mechanisms that will allow SavingsCELO users t
 sCELO tokens are fully fungible, standardized tokens, thus they can be easily integrated in most DeFi projects that
 get deployed on the Celo network. First such integration will come through [Ubeswap](https://ubeswap.org). 
 
-CELO+sCELO trading pair is deployed on Ubeswap. Using this pool, sCELO tokens can be sold for CELO instantly,
+[CELO+sCELO trading pair](https://info.ubeswap.org/pair/0xa813bb1df70128d629f1a41830578fa616daeeec) is deployed on Ubeswap. Using this pool, sCELO tokens can be sold for CELO instantly,
 at a market price. Caveat is of course that market price will be variable depending on the demand and the supply. In
 addition to that, Ubeswap charges additional 0.3% trading fee for the trades. 
 
