@@ -9,8 +9,8 @@ unexpectedly.
 
 # Liquidity
 
-Ubeswap Liquidity stats are still under development but they can be accessed here:
-https://info.ubeswap.org/pair/0xa813bb1df70128d629f1a41830578fa616daeeec
+Ubeswap Liquidity stats can be accessed here:
+* https://info.ubeswap.org/pair/0xa813bb1df70128d629f1a41830578fa616daeeec
 
 When using SavingsCELO app to add liquidity to the pool, app will automatically:
 - Calculate minimum amount of CELO required if you are adding sCELO tokens.
