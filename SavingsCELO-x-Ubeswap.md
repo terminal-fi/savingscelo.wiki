@@ -16,7 +16,12 @@ When using SavingsCELO app to add liquidity to the pool, app will automatically:
 - Calculate minimum amount of CELO required if you are adding sCELO tokens.
 - Convert any excess amount of CELO tokens to sCELO to add liquidity in proportional way. 
   - This allows you to add any amount of CELO tokens safely, without needing to provide proportional sCELO tokens yourself.
-- Warn if pool is not balanced and can cause large amounts of "impermanent loss" due to future price changes.
+- Warn if pool is not balanced and can cause large amounts of "divergence loss" due to future price changes.
 
-If liquidity is added when the pool is properly balanced, there should be no dangers of "impermanent losses".
-If pool becomes dis-balanced due to price changes, that will only cause "impermanent gains".
+If liquidity is added when the pool is properly balanced, there should be no dangers of "divergence losses".
+If pool becomes dis-balanced due to price changes, that will only cause "divergence gains", this because sCELO
+tokens can always be redeemed back to CELO tokens through standard SavingsCELO withdraw flow.
+
+Learn more about Ubeswap/Uniswap pools:
+* https://uniswap.org/docs/v2/core-concepts/pools/
+* https://pintail.medium.com/uniswap-a-good-deal-for-liquidity-providers-104c0b6816f2
