@@ -19,7 +19,7 @@ When using SavingsCELO app to add liquidity to the pool, app will automatically:
 - Warn if pool is not balanced and can cause large amounts of "divergence loss" due to future price changes.
 
 If liquidity is added when the pool is properly balanced, there should be no dangers of "divergence losses".
-If pool becomes dis-balanced due to price changes, that will only cause "divergence gains", this because sCELO
+If pool becomes dis-balanced due to price changes, that will only cause "divergence gains", this is because sCELO
 tokens can always be redeemed back to CELO tokens through standard SavingsCELO withdraw flow.
 
 Learn more about Ubeswap/Uniswap pools:
