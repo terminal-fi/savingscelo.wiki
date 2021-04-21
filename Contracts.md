@@ -7,10 +7,13 @@
 Owner & Group Manager control various permissions related to voting and selecting the validator groups. No one other than the users
 themselves have control over the funds itself. 
   * Owner: MultiSig: 0x7D2BCa77a248D7A9D306aDee837132e19c8B6096
-    * 2 out of 3 MultiSig
-    * [WOTrust Validator Group](https://thecelo.com/group/wotrust)
-    * [Censusworks Validator Group](https://thecelo.com/group/censusworks)
-    * [Ubeswap Labs](https://ubeswap.org/)
+    * 2 out of 3 MultiSig:
+      * [WOTrust Validator Group](https://thecelo.com/group/wotrust)
+      * [Censusworks Validator Group](https://thecelo.com/group/censusworks)
+      * [Ubeswap Labs](https://ubeswap.org/)
+  * Group Manager: WOTrust: 0x4d82BfC8823a4F3AF82B0AdE52ff3e2d74A04757
+    * Voted Group: WOTrust: [0x7C75B0B81A54359E9dCCDa9cb663ca2e3De6B710](https://thecelo.com/group/wotrust)
+
 ```
 > celocli multisig:show 0x7D2BCa77a248D7A9D306aDee837132e19c8B6096
 Owners: 
@@ -20,8 +23,7 @@ Owners:
 Required confirmations: 2 
 Required confirmations (internal): 2 
 ```
-  * Group Manager: WOTrust: 0x4d82BfC8823a4F3AF82B0AdE52ff3e2d74A04757
-    * Voted Group: WOTrust: [0x7C75B0B81A54359E9dCCDa9cb663ca2e3De6B710](https://thecelo.com/group/wotrust)
+  
 
 # Baklava & Alfajores
 
