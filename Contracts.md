@@ -7,6 +7,10 @@
 Owner & Group Manager control various permissions related to voting and selecting the validator groups. No one other than the users
 themselves have control over the funds itself. 
   * Owner: MultiSig: 0x7D2BCa77a248D7A9D306aDee837132e19c8B6096
+    * 2 out of 3 MultiSig
+    * [WOTrust Validator Group](https://thecelo.com/group/wotrust)
+    * [Censusworks Validator Group](https://thecelo.com/group/censusworks)
+    * [Ubeswap Labs](https://ubeswap.org/)
 ```
 > celocli multisig:show 0x7D2BCa77a248D7A9D306aDee837132e19c8B6096
 Owners: 
